@@ -10,7 +10,7 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Chaoyue Xing | From 3D Human Motion to Humanoid Control">
 <meta property="og:url" content="https://xccyue.github.io/homepage/">
-<meta property="og:description" content="Chaoyue Xing’s academic homepage. Research on humanoid robotics, whole-body loco-manipulation and 3D human interaction at ANU and AgiBot.">
+<meta property="og:description" content="Chaoyue Xing’s academic homepage. Research on humanoid robotics, whole-body loco-manipulation and human–scene–object interaction at ANU and AgiBot.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Chaoyue Xing | From 3D Human Motion to Humanoid Control">
 <script type="application/ld+json">
@@ -37,7 +37,7 @@
 <meta property="og:image" content="https://xccyue.github.io/homepage/media/a3.jpg">
 <meta property="og:image:alt" content="AgiBot A3 performing a vault with DynaMimic">
 <link rel="preload" href="assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=video1">
+<link rel="stylesheet" href="style.css?v=path3">
 </head>
 <body id="about">
 <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="symbols">
@@ -88,27 +88,33 @@
 <figcaption><span lang="en">DynaMimic · AgiBot A3 hardware</span><span lang="zh-CN">DynaMimic · 智元 A3 实机演示</span></figcaption>
 </figure>
 </section>
-<section id="research"><h2><span lang="en">Research areas</span><span lang="zh-CN">研究方向</span></h2>
+<section id="research">
+<div class="path" id="research-path">
+<h2><span lang="en">Research path</span><span lang="zh-CN">研究脉络</span></h2>
+<ol>
+<li><a href="#interphys">InterPhys</a><div><span lang="en">Human–Scene–Object Interaction</span><span lang="zh-CN">人体、场景与物体交互</span></div></li>
+<li><a href="#dynamimic">DynaMimic</a><div><span lang="en">Human–Humanoid</span><span lang="zh-CN">从人体到人形机器人</span></div></li>
+</ol>
+</div>
+<h2><span lang="en">Research areas</span><span lang="zh-CN">研究方向</span></h2>
 <div class="areas"><div class="story" id="geometry">
+<h3><span lang="en">Human–scene–object interaction</span><span lang="zh-CN">人体、场景与物体交互</span></h3>
 <figure class="reel">
 <div class="screen">
-<video muted loop playsinline preload="none" controls poster="media/scene.jpg" src="media/scene.mp4" aria-label="InterPhys · Moving a vase in a TRUMANS scene" data-label="InterPhys · 在 TRUMANS 场景中移动花瓶"></video>
+<video muted loop playsinline preload="none" controls poster="media/interphys.jpg" src="media/interphys.mp4" aria-label="InterPhys · Picking up and carrying a box" data-label="InterPhys · 拾起与搬运箱子"></video>
 <div class="playbar" hidden>
 <button class="switch" type="button"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span class="sr"><span lang="en">Play</span><span lang="zh-CN">播放</span></span></button>
 <div class="meter" aria-hidden="true"><i></i></div>
 <button class="expand" type="button"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span class="sr"><span lang="en">Enlarge video</span><span lang="zh-CN">放大视频</span></span></button>
 </div></div>
-<figcaption><span lang="en">InterPhys · Moving a vase in a TRUMANS scene</span><span lang="zh-CN">InterPhys · 在 TRUMANS 场景中移动花瓶</span></figcaption>
+<figcaption><span lang="en">InterPhys · Picking up and carrying a box</span><span lang="zh-CN">InterPhys · 拾起与搬运箱子</span></figcaption>
 </figure>
 <div class="storytext">
-<h3><span lang="en">Human–scene interaction</span><span lang="zh-CN">人体与场景交互</span></h3>
-<p><span lang="en">Where will someone step as they carry a vase past a sofa? I use the changing distances between the body and nearby surfaces to predict and generate motion.</span><span lang="zh-CN">一个人捧着花瓶绕过沙发，下一步会落在哪里？我用人体与周围表面之间的距离变化，预测和生成人体动作。</span></p>
-<div class="path"><h4><span lang="en">Research path</span><span lang="zh-CN">研究历程</span></h4><ol><li><div><a href="#forecasting">Mutual Distance <span aria-hidden="true">↗</span></a><small>ECCV 2024</small></div><p><span lang="en">Forecast movement from body–scene distances.</span><span lang="zh-CN">用人体与场景的距离预测动作。</span></p></li>
-<li><div><a href="#mdnet">MDNet <span aria-hidden="true">↗</span></a><small>ECCV 2026</small></div><p><span lang="en">Generate motion from language and 3D geometry.</span><span lang="zh-CN">结合语言和场景几何生成人体动作。</span></p></li>
-<li><div><a href="#interphys">InterPhys <span aria-hidden="true">↗</span></a><small>CVPR 2026</small></div><p><span lang="en">Model how people move objects in a scene.</span><span lang="zh-CN">模拟人在场景中搬动物体的过程。</span></p></li>
-</ol></div>
+<p><span lang="en">How do people adjust their grip and foot placement when lifting a box? I model how the body moves in relation to the object and the surrounding scene.</span><span lang="zh-CN">弯腰搬箱子时，人会怎样调整手的位置和脚下的站姿？我研究人体、物体与周围环境的相对位置如何影响动作。</span></p>
+<div class="related"><a href="#forecasting">Mutual Distance <span aria-hidden="true">↗</span></a><a href="#mdnet">MDNet <span aria-hidden="true">↗</span></a><a href="#interphys">InterPhys <span aria-hidden="true">↗</span></a></div>
 </div></div>
 <div class="story" id="forces">
+<h3><span lang="en">Contact forces & physical modeling</span><span lang="zh-CN">接触力与物理建模</span></h3>
 <figure class="reel">
 <div class="screen">
 <video muted loop playsinline preload="none" controls poster="media/forces.jpg" src="media/forces.mp4" aria-label="DynaMimic · Wrist contact during a vault, slow motion" data-label="DynaMimic · 翻越障碍时的腕部接触，慢动作"></video>
@@ -120,14 +126,11 @@
 <figcaption><span lang="en">DynaMimic · Wrist contact during a vault, slow motion</span><span lang="zh-CN">DynaMimic · 翻越障碍时的腕部接触，慢动作</span></figcaption>
 </figure>
 <div class="storytext">
-<h3><span lang="en">Contact forces & physical modeling</span><span lang="zh-CN">接触力与物理建模</span></h3>
 <p><span lang="en">When a hand lands on a vaulting box, it briefly supports the body. I study where contact occurs and how the resulting forces change whole-body motion.</span><span lang="zh-CN">翻越跳箱时，手会短暂支撑身体。我研究接触发生在哪里，以及接触产生的力如何改变全身运动。</span></p>
-<div class="path"><h4><span lang="en">Research path</span><span lang="zh-CN">研究历程</span></h4><ol><li><div><a href="#interphys">InterPhys <span aria-hidden="true">↗</span></a><small>CVPR 2026</small></div><p><span lang="en">Use force and torque balance to constrain human motion.</span><span lang="zh-CN">用力与力矩的平衡约束人体运动。</span></p></li>
-<li><div><a href="#parkour">Beyond Motion Priors <span aria-hidden="true">↗</span></a><small>arXiv 2026</small></div><p><span lang="en">Learn parkour from motion and simulated contact forces.</span><span lang="zh-CN">结合动作示范和仿真接触力学习跑酷。</span></p></li>
-<li><div><a href="#dynamimic">DynaMimic <span aria-hidden="true">↗</span></a><small>arXiv 2026</small></div><p><span lang="en">Predict contact forces and torques at support points.</span><span lang="zh-CN">预测支撑点的接触力与力矩。</span></p></li>
-</ol></div>
+<div class="related"><a href="#interphys">InterPhys <span aria-hidden="true">↗</span></a><a href="#parkour">Beyond Motion Priors <span aria-hidden="true">↗</span></a><a href="#dynamimic">DynaMimic <span aria-hidden="true">↗</span></a></div>
 </div></div>
 <div class="story" id="tracking">
+<h3><span lang="en">World models & motion tracking</span><span lang="zh-CN">世界模型与运动跟踪</span></h3>
 <figure class="reel">
 <div class="screen">
 <video muted loop playsinline preload="none" controls poster="media/tracking.jpg" src="media/tracking.mp4" aria-label="Reference motion (left) · DynaMimic simulation (right)" data-label="左侧为参考动作 · 右侧为 DynaMimic 仿真跟踪"></video>
@@ -139,29 +142,24 @@
 <figcaption><span lang="en">Reference motion (left) · DynaMimic simulation (right)</span><span lang="zh-CN">左侧为参考动作 · 右侧为 DynaMimic 仿真跟踪</span></figcaption>
 </figure>
 <div class="storytext">
-<h3><span lang="en">World models & motion tracking</span><span lang="zh-CN">世界模型与运动跟踪</span></h3>
 <p><span lang="en">How can a robot follow a demonstration when its feet leave the ground? Our world model combines learned contact forces with rigid-body dynamics to predict the next state.</span><span lang="zh-CN">双脚离地时，机器人如何跟上示范动作？我们的世界模型将学习到的接触力与刚体动力学相结合，预测机器人下一时刻的状态。</span></p>
-<div class="path"><h4><span lang="en">Research path</span><span lang="zh-CN">研究历程</span></h4><ol><li><div><a href="#dynamimic">DynaMimic <span aria-hidden="true">↗</span></a><small>arXiv 2026</small></div><p><span lang="en">Train whole-body tracking policies using a physics-informed world model.</span><span lang="zh-CN">用融入物理规律的世界模型训练全身跟踪策略。</span></p></li>
-<li><div><a href="https://xccyue.github.io/DynaMimic-site/"><span lang="en">Hardware tests</span><span lang="zh-CN">实机测试</span> <span aria-hidden="true">↗</span></a><small>AgiBot A3</small></div><p><span lang="en">Test stair climbing, vaulting and recovery on a real humanoid.</span><span lang="zh-CN">在真实机器人上测试上台阶、翻越障碍和倒地起身。</span></p></li>
-</ol></div>
+<div class="related"><a href="#dynamimic">DynaMimic <span aria-hidden="true">↗</span></a><a href="https://xccyue.github.io/DynaMimic-site/"><span lang="en">A3 hardware tests</span><span lang="zh-CN">A3 实机测试</span> <span aria-hidden="true">↗</span></a></div>
 </div></div>
 <div class="story" id="manipulation">
+<h3><span lang="en">Whole-body loco-manipulation</span><span lang="zh-CN">全身移动操作</span></h3>
 <figure class="reel">
 <div class="screen">
-<video muted loop playsinline preload="none" controls poster="media/carry.jpg" src="media/carry.mp4" aria-label="G1 simulation · Box carrying with the reference in cyan" data-label="G1 搬箱仿真 · 青色为参考动作"></video>
+<video muted loop playsinline preload="none" controls poster="media/a3-carry.jpg" src="media/a3-carry.mp4" aria-label="AgiBot A3 simulation · The box follows a reference trajectory" data-label="智元 A3 搬箱仿真 · 箱子沿参考轨迹运动"></video>
 <div class="playbar" hidden>
 <button class="switch" type="button"><svg class="icon" aria-hidden="true"><use href="#play"/></svg><span class="sr"><span lang="en">Play</span><span lang="zh-CN">播放</span></span></button>
 <div class="meter" aria-hidden="true"><i></i></div>
 <button class="expand" type="button"><svg class="icon" aria-hidden="true"><use href="#expand"/></svg><span class="sr"><span lang="en">Enlarge video</span><span lang="zh-CN">放大视频</span></span></button>
 </div></div>
-<figcaption><span lang="en">G1 simulation · Box carrying with the reference in cyan</span><span lang="zh-CN">G1 搬箱仿真 · 青色为参考动作</span></figcaption>
+<figcaption><span lang="en">AgiBot A3 simulation · The box follows a reference trajectory</span><span lang="zh-CN">智元 A3 搬箱仿真 · 箱子沿参考轨迹运动</span></figcaption>
 </figure>
 <div class="storytext">
-<h3><span lang="en">Whole-body loco-manipulation</span><span lang="zh-CN">全身移动操作</span></h3>
 <p><span lang="en">A robot has to adjust its balance as it lifts a box, walks with it and sets it down. I study how the hands, torso and feet can coordinate throughout the task.</span><span lang="zh-CN">从抬起箱子、搬运到放下，机器人需要不断调整平衡。我研究双手、躯干和步伐如何在整个过程中协调配合。</span></p>
-<div class="path"><h4><span lang="en">Research path</span><span lang="zh-CN">研究历程</span></h4><ol><li><div><b><span lang="en">Box carrying</span><span lang="zh-CN">搬箱仿真</span></b><small>G1</small></div><p><span lang="en">Compare a simulated rollout with its reference on a training sequence.</span><span lang="zh-CN">在训练序列上对照仿真执行结果与参考动作。</span></p></li>
-<li><div><a href="#experience"><span lang="en">AgiBot A3</span><span lang="zh-CN">智元 A3</span> <span aria-hidden="true">↗</span></a><small><span lang="en">Ongoing</span><span lang="zh-CN">在研</span></small></div><p><span lang="en">My team is developing a foundation model for whole-body loco-manipulation.</span><span lang="zh-CN">我带领团队开发全身移动操作基础模型。</span></p></li>
-</ol></div>
+<div class="related"><a href="#experience"><span lang="en">Ongoing work at AgiBot</span><span lang="zh-CN">智元在研项目</span> <span aria-hidden="true">↗</span></a></div>
 </div></div>
 </div></section>
 <section id="publications">
@@ -669,10 +667,10 @@ document.querySelectorAll('.copy').forEach(btn => {
 <template>Homepage artwork and research media
 
 Research videos
-Human–scene interaction — InterPhys supplementary video, our synthesized motion in a TRUMANS scene.
+Human–scene–object interaction — InterPhys, two examples of synthesized human motion from our experiments.
 Contact modeling — DynaMimic, wrist contact during a simulated vault, slow motion.
 Motion tracking — DynaMimic, paired reference and tracking clips from the project demo.
-Loco-manipulation — G1 box carrying simulation with reference overlay, training sequence. No A3 hardware result is implied.
+Loco-manipulation — AgiBot A3 box-carrying motion tracking in simulation. The box trajectory is prescribed by the reference.
 
 The profile image is a custom 3D portrait based on the AgiBot A3 meshes from the DynaMimic release. The model was modified with custom ear assemblies and luminous eyes, posed and lit in a blue studio setting, and rendered with Mitsuba. The stylized avatar is not a photograph of the robot.
 https://github.com/AgibotTech/Dynamimic
