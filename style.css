@@ -181,33 +181,34 @@ figcaption{font-size:13px;font-weight:570;color:#acbacb;margin-top:10px}
 dialog video{aspect-ratio:auto;max-height:78vh;object-fit:contain}
 #research{padding-top:clamp(30px,3.5cqw,52px)}
 #research h2{margin-bottom:clamp(25px,2.8cqw,38px)}
-#research .path h2{display:flex;align-items:center;gap:18px;color:var(--accent);font:600 13px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;margin:0 0 1.45em}
-.path h2:after{content:"";height:1px;flex:1;background:var(--line)}
-.path ol{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:4%;margin:0 0 clamp(34px,4.1cqw,55px)}
-.path li{position:relative}
-.path li:first-child:after{content:"";position:absolute;inset:1.65cqw 0 auto 34%;height:18px;background:linear-gradient(90deg,#295564,var(--blue));clip-path:polygon(0 46%,calc(100% - 11px) 46%,calc(100% - 20px) 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,calc(100% - 20px) 100%,calc(100% - 11px) 54%,0 54%)}
-.path a{display:inline-block;font-size:clamp(26px,3.46cqw,44px);font-weight:760;line-height:1.24;letter-spacing:-.04em}
-.path li div{font-size:clamp(16px,1.84cqw,23px);font-weight:630;letter-spacing:-.02em;color:var(--ink);margin-top:5px}
-.areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,4.6cqw,62px) 4%}
-.story{display:flex;flex-direction:column}
-.story h3{font-size:clamp(20px,2.36cqw,31px);letter-spacing:-.035em;margin-bottom:17px}
-.story video{aspect-ratio:1.62}
-#manipulation video{object-position:50% 38%}
-.storytext{display:flex;flex:1;flex-direction:column}
-.storytext>p{margin:14px 0 16px;line-height:1.62;font-size:clamp(15px,1.38cqw,17px);text-wrap:pretty}
-.related{display:flex;align-items:baseline;gap:6px clamp(13px,1.75cqw,24px);flex-wrap:wrap;margin-top:auto;font-size:clamp(14px,1.3cqw,16px);font-weight:680}
-.related [aria-hidden]{font-weight:500;font-size:.92em}
+.story{display:grid;grid-template-columns:47% 48%;column-gap:5%;align-items:start}
+.story+.story{border-top:1px solid var(--line);padding-top:4cqw;margin-top:4cqw}
+.story h3{font-size:clamp(23px,2.56cqw,34px);text-wrap:balance;letter-spacing:-.035em}
+.storytext>p{margin:14px 0 22px;line-height:1.62;font-size:clamp(15px,1.38cqw,17px);text-wrap:pretty}
+.path h4{display:flex;align-items:center;gap:14px;margin:0 0 16px;font:600 12px/1.5 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.path h4:after{content:'';background:var(--line);height:1px;flex:1}
+.path ol{list-style:none;padding-left:2px}
+.path li{position:relative;padding-left:21px;font-size:clamp(15px,1.33cqw,17px)}
+.path li+li{margin-top:13px}
+.path li:not(:last-child):before{content:'';position:absolute;top:12px;left:3px;bottom:-24px;border-left:1px solid #345063}
+.path li:after{content:'';position:absolute;left:0;top:9px;width:7px;height:7px;border-radius:100%;background:var(--blue);box-shadow:0 0 0 4px var(--bg)}
+.path li div{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.path li a,.path li b{font-weight:710;color:var(--ink)}
+.path a:hover,.path a [aria-hidden]{color:var(--blue)}
+.path small{font:500 12px/1.4 var(--mono);color:var(--muted)}
+.path li p{font-size:clamp(14px,1.23cqw,15.5px);line-height:1.5;color:#b3c2d4}
+@media(min-width:811px){.story .reel{position:sticky;top:110px}}
 @media(max-width:810px){
  .hero{grid-template-columns:1fr;gap:27px;padding:32px 0}
  h1{font-size:min(9.38cqw,57px)}
- .areas{grid-template-columns:1fr;row-gap:0}
- .story h3{font-size:clamp(22px,5.5cqw,29px);margin-bottom:14px;text-wrap:balance}
- .story+.story{margin-top:30px;padding-top:30px;border-top:1px solid var(--line)}
- .storytext>p{margin:12px 0}
- .path ol{grid-template-columns:1fr;gap:28px;padding-left:26px}
- .path li:first-child:after{inset:17px auto -39px -21px;height:auto;width:10px;clip-path:polygon(42% 0,58% 0,58% calc(100% - 6px),100% calc(100% - 10px),100% calc(100% - 7px),50% 100%,0 calc(100% - 7px),0 calc(100% - 10px),42% calc(100% - 6px));background:linear-gradient(#295564,var(--blue))}
- .path li:first-child:before{content:"";width:8px;height:8px;background:var(--blue);position:absolute;left:-20px;top:12px;border-radius:50%}
- .path li div{font-size:clamp(14px,4.3cqw,19px);margin-top:2px}
+ .story{display:flex;flex-direction:column;gap:13px}
+ .storytext{display:contents}
+ .story h3{order:-1;font-size:clamp(22px,5.5cqw,29px)}
+ .storytext>p{margin:2px 0 4px}
+ .reel,.path{width:100%}
+ .story+.story{margin-top:32px;padding-top:32px}
+ .path h4{margin-bottom:13px}
+ .path li+li{margin-top:12px}
  figcaption{font-size:12px;margin-top:8px}
  .playbar{padding:5px 1px 0;gap:2px}
  .playbar button{height:36px}
